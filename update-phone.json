@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.hongguo.shortplay",
-  "versionCode": 41,
-  "versionName": "2.0.8",
+  "versionCode": 42,
+  "versionName": "2.0.9",
   "minSdk": 21,
-  "tag": "phone-v2.0.8",
+  "tag": "phone-v2.0.9",
   "apk": {
-    "name": "hongguophone-2.0.8-android8.apk",
-    "size": 4348314,
-    "sha256": "62fbfb0c02b5eb6e0e1275e5957501df5cc1836e6c6a683df00f8f88b203a16d"
+    "name": "hongguophone-2.0.9-android8.apk",
+    "size": 4348312,
+    "sha256": "43e8dbd7337021fb6f3f29cf829ff039940b2a2b5c6887f0f4676a408710ee0e"
   },
-  "notes": "2.0.8 同步 TV 端的分集修复：站点改版后旧版拿不到可用分集，新版改走另一条接口。分集万一失败只会提示「分集暂不可用 + 重新加载」，不再白屏。建议升级。"
+  "notes": "2.0.9 只做版本号对齐，功能与 2.0.8 相同（2.0.8 的分集修复已包含在内）。不装也不影响使用。"
 }
