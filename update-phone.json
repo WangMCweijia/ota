@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.hongguo.shortplay",
-  "versionCode": 40,
-  "versionName": "2.0.7",
+  "versionCode": 41,
+  "versionName": "2.0.8",
   "minSdk": 21,
-  "tag": "phone-v2.0.7",
+  "tag": "phone-v2.0.8",
   "apk": {
-    "name": "hongguophone-2.0.7-android8.apk",
-    "size": 4346356,
-    "sha256": "bb350881f47a6e308f939bb9bb8ec15f4ffff604b13152a3fb5be9d6ca53c5c7"
+    "name": "hongguophone-2.0.8-android8.apk",
+    "size": 4348314,
+    "sha256": "62fbfb0c02b5eb6e0e1275e5957501df5cc1836e6c6a683df00f8f88b203a16d"
   },
-  "notes": "2.0.7：同步 core 的取址熔断半开策略，Worker 恢复后自动接回远端取址。UI 未改。"
+  "notes": "2.0.8 同步 TV 端的分集修复：站点改版后旧版拿不到可用分集，新版改走另一条接口。分集万一失败只会提示「分集暂不可用 + 重新加载」，不再白屏。建议升级。"
 }
