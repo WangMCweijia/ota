@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.kunkun.hongguotv",
-  "versionCode": 42,
-  "versionName": "2.0.8",
+  "versionCode": 43,
+  "versionName": "2.0.9",
   "minSdk": 21,
-  "tag": "kotlin-v2.0.8-wb",
+  "tag": "kotlin-v2.0.9-wb",
   "apk": {
-    "name": "hongguotv-kotlin-2.0.8-android8.apk",
-    "size": 2955953,
-    "sha256": "f12b0cd4c6d62c73b65085d997fcf83b2870c849b915740d3c7a3e04e7747a9b"
+    "name": "hongguotv-kotlin-2.0.9-android8.apk",
+    "size": 2956010,
+    "sha256": "653f2c871535583830723966467a734bdb13971adfdc56a2185c4f73175096eb"
   },
-  "notes": "2.0.8 修好了「分集数据异常 / 一集都播不了」。站点把详情页的分集列表换成了 3 条预览令牌，旧版拿它取播放地址必然失败；新版改走另一条接口拿完整分集。同时分集万一拿不到，只会提示「分集暂不可用 + 重新加载」，不再白屏或闪退。建议 2.0.7 用户尽快升级。"
+  "notes": "2.0.9 修好了「某些集的画面顶部花屏」（例如左道第一季第 31 集）。原因是换集时沿用了上一集的硬解模式，去解一档分辨率带零头的 1080P 片源。现在换集时只要没法提前确认解码模式就重建播放器，画面正常；代价是选集跳集的起播慢一点点，连播不受影响。"
 }
