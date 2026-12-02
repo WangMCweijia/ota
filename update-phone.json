@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.hongguo.shortplay",
-  "versionCode": 42,
-  "versionName": "2.0.9",
+  "versionCode": 43,
+  "versionName": "2.1.0",
   "minSdk": 21,
-  "tag": "phone-v2.0.9",
+  "tag": "phone-v2.1.0",
   "apk": {
-    "name": "hongguophone-2.0.9-android8.apk",
-    "size": 4348312,
-    "sha256": "43e8dbd7337021fb6f3f29cf829ff039940b2a2b5c6887f0f4676a408710ee0e"
+    "name": "hongguophone-2.1.0-android8.apk",
+    "size": 4356376,
+    "sha256": "9874574119a7a5175ace979895d9a7c17d7b8e4bec18bb1026fb91cdbac88ba6"
   },
-  "notes": "2.0.9 只做版本号对齐，功能与 2.0.8 相同（2.0.8 的分集修复已包含在内）。不装也不影响使用。"
+  "notes": "2.1.0 与 TV 端同一套激活机制：首次打开输一次激活码，之后长期有效。播放体验无变化。"
 }
