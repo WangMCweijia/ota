@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.kunkun.hongguotv",
-  "versionCode": 43,
-  "versionName": "2.0.9",
+  "versionCode": 48,
+  "versionName": "2.1.4",
   "minSdk": 21,
-  "tag": "kotlin-v2.0.9-wb",
+  "tag": "kotlin-v2.1.4-wb",
   "apk": {
-    "name": "hongguotv-kotlin-2.0.9-android8.apk",
-    "size": 2956010,
-    "sha256": "653f2c871535583830723966467a734bdb13971adfdc56a2185c4f73175096eb"
+    "name": "hongguotv-kotlin-2.1.4-android8.apk",
+    "size": 2960874,
+    "sha256": "dedc1ce4210a77180f418b2adccb42d4c6e6f398e3791cce48534b3724793c55"
   },
-  "notes": "2.0.9 稳定版。"
+  "notes": "首次打开需要输入激活码（激活一次长期有效，换机或重装需要重新输入）。本版修复：整部剧被压到 360P 的选档问题；激活码输错 20 次会锁定设备，锁定时界面显示解封码与 IP。"
 }
