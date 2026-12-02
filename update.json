@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.kunkun.hongguotv",
-  "versionCode": 44,
-  "versionName": "2.1.0",
+  "versionCode": 43,
+  "versionName": "2.0.9",
   "minSdk": 21,
-  "tag": "kotlin-v2.1.0-wb",
+  "tag": "kotlin-v2.0.9-wb",
   "apk": {
-    "name": "hongguotv-kotlin-2.1.0-android8.apk",
-    "size": 2959504,
-    "sha256": "326606ab7d7f022616a17ffcf910e8dc52ef0a28503e7dcca2526ec451eef67f"
+    "name": "hongguotv-kotlin-2.0.9-android8.apk",
+    "size": 2956010,
+    "sha256": "653f2c871535583830723966467a734bdb13971adfdc56a2185c4f73175096eb"
   },
-  "notes": "2.1.0 首次打开需要输入一次激活码（之后长期有效，重装才需要重输）。加这个是为了挡住安装包被随手转发、服务不被白用，播放内容和体验没有变化。服务端还没开强制之前，不激活也能正常播放。"
+  "notes": "2.0.9 稳定版。"
 }
