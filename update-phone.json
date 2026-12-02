@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.hongguo.shortplay",
-  "versionCode": 43,
-  "versionName": "2.1.0",
+  "versionCode": 45,
+  "versionName": "2.1.4",
   "minSdk": 21,
-  "tag": "phone-v2.1.0",
+  "tag": "phone-v2.1.4",
   "apk": {
-    "name": "hongguophone-2.1.0-android8.apk",
-    "size": 4356376,
-    "sha256": "9874574119a7a5175ace979895d9a7c17d7b8e4bec18bb1026fb91cdbac88ba6"
+    "name": "hongguophone-2.1.4-android8.apk",
+    "size": 4375616,
+    "sha256": "c06f0924ca75b19ff37c3154cb9deeb82499db30a5a2dacda52ece634f8db139"
   },
-  "notes": "2.1.0 与 TV 端同一套激活机制：首次打开输一次激活码，之后长期有效。播放体验无变化。"
+  "notes": "与 TV 端同一套激活机制：首次打开输一次激活码，之后长期有效。本版修复整部剧被压到 360P 的选档问题；激活码输错 20 次会锁定设备，锁定时界面显示解封码与 IP（可长按复制）。"
 }
